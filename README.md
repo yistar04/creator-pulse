@@ -6,7 +6,7 @@
 
 [简体中文](README.zh-CN.md) | English
 
-[![CI](https://github.com/jiezeng2004-design/creator-pulse/actions/workflows/ci.yml/badge.svg)](https://github.com/jiezeng2004-design/creator-pulse/actions/workflows/ci.yml)
+[![CI](https://github.com/yistar04/creator-pulse/actions/workflows/ci.yml/badge.svg)](https://github.com/yistar04/creator-pulse/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-111827.svg)](LICENSE)
 [![Python 3.12+](https://img.shields.io/badge/Python-3.12%2B-3776AB.svg?logo=python&logoColor=white)](https://www.python.org/)
 [![React + Vite](https://img.shields.io/badge/Frontend-React%20%2B%20Vite-61DAFB.svg?logo=react&logoColor=111827)](frontend/)
